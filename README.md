@@ -14,8 +14,6 @@ Outside of work and university, I build engineering software around IFC/BIM and 
 
 - **BMW Group** — Software & Data Engineering *(Working Student, Oct 2025 – Present)* · Full-Stack Development *(Intern, Apr – Sep 2025)*
 - **Technical University of Munich (TUM)** — M.Sc. Information Technologies for the Built Environment · AI Guide & Workshop Facilitator (*ProLehr*, 2025)
-- **Elgama-Elektronika** — QA Specialist, electronic meter firmware *(Vilnius, 2023)*
-
 ### Stack
 
 `Python` · `TypeScript` · `React` · `FastAPI` · `Node.js` · `SQL` · `Three.js` · `web-ifc` · `OpenCASCADE` · `SwiftUI` · `Docker`
